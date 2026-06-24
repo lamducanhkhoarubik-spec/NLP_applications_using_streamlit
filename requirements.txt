@@ -1,0 +1,8 @@
+streamlit
+langdetect
+pyspellchecker
+nltk
+langcodes
+deep-translator
+python-docx
+pypdf
